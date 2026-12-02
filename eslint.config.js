@@ -13,6 +13,8 @@ export default [
     ignores: [
       '**/dist/**',
       '**/node_modules/**',
+      '**/.next/**',
+      '**/next-env.d.ts',
       '**/.deplyze-cache/**',
       '**/coverage/**',
       '.scratch/**',

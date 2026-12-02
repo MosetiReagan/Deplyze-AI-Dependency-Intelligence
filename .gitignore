@@ -9,3 +9,7 @@ coverage/
 .env.*
 !.env.example
 .vitest/
+
+# Next.js landing build output
+apps/landing/.next/
+apps/landing/next-env.d.ts
