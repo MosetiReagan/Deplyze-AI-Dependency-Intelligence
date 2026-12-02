@@ -68,8 +68,8 @@ npm install -g deplyze
 pnpm add -g deplyze
 
 # from source
-git clone https://github.com/deplyze/deplyze.git
-cd deplyze
+git clone https://github.com/MosetiReagan/Deplyze-AI-Dependency-Intelligence.git
+cd Deplyze-AI-Dependency-Intelligence
 pnpm install
 pnpm build
 node apps/cli/dist/bin.js scan --path /path/to/project
